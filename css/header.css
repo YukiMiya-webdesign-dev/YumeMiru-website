@@ -1,0 +1,103 @@
+:root {
+    --text-colour1: #000000;
+    --text-colour2: #ffffff;
+    --body-colour: #F8FAFF;
+    --header-colour: #E8EEF8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'poppins', sans-serif;
+    background-color: var(--body-colour);
+}
+
+a {
+    color: var(--text-colour1);
+    text-decoration: none;
+}
+
+/* NAVBAR */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1324px;
+    margin: 25px auto;
+    padding: 15px 25px;
+    background-color: var(--header-colour);
+    border-radius: 35px;
+    border: 1px solid #000000;
+}
+
+.brand {
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+}
+
+.brand p {
+    opacity: 50%;
+}
+
+.navigation ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navigation a {
+    font-size:25px; 
+}
+
+/* Animation */
+nav ul li a {
+    position: relative;
+    text-decoration: none;
+    color: var(--text-colour1);
+}
+
+nav ul li a::after {
+    content: "";
+    position: absolute;
+
+    left: 0;
+    bottom: -5px;
+
+    width: 100%;
+    height: 2px;
+
+    background-color: #87AFCF;
+
+    transform: scaleX(0);
+    transform-origin: left;
+
+    transition: transform 0.3s ease;
+}
+
+nav ul li a:hover::after {
+    transform: scaleX(1);
+}
+
+nav ul li a.active::after {
+    transform: scaleX(1);
+}
+
+nav ul:hover a.active:not(:hover)::after {
+    transform: scaleX(0);
+}
+
+
+
+
+

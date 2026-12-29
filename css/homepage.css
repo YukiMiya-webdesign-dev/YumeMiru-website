@@ -1,0 +1,34 @@
+:root {
+    --text-colour1: #000000;
+    --text-colour2: #ffffff;
+    --body-colour: #F8FAFF;
+    --header-colour: #E8EEF8;
+    --discription-colour: #DCE8F7;
+    --button-colour: #25283A;
+    --cardbackground-colour: #F7F7FA;
+    --discovercard-colour: #E8EEF8;
+    --designcard-colour: #E9ECF7;
+    --developcard-colour: #DCE8F7;
+    --launchcard-colour: #F0F5FC;
+    --footer-colour: #E9ECF7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'poppins', sans-serif;
+    background-color: var(--body-colour);
+}
+
+a {
+    color: var(--text-colour1);
+    text-decoration: none;
+}
