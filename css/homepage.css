@@ -167,3 +167,75 @@ a {
     font-size: 17px;
     opacity: 50%;
 }
+
+/* SECTION 3: Selecter work */
+.selected-work {
+    max-width: 1424px;
+    margin: 40px auto;
+    padding: 45px;
+    background-color: var(--cardbackground-colour);
+    border-radius: 35px;
+    border: 1px solid #000000;
+}
+
+/* GRID */
+.work-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+    margin-top: 45px;
+}
+
+/* Project card */
+project-card {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Project image */
+.project-image img {
+    object-fit: cover;
+    width: 100%;
+    aspect-ratio: 1.12 / 1;
+    border-radius: 30px;
+    border: 2px solid #000000;
+}
+
+/* Project info */
+.project-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    gap: 20px;
+}
+
+.project-info h3 {
+    font-size: 25px;
+    font-weight: 500;
+    border: 1px solid #000000;
+    padding: 5px 30px;
+    margin-left: 15px;
+
+}
+
+/* View button */
+.project-button {
+    background-color: var(--button-colour);
+    color: var(--text-colour2);
+    padding: 10px 125px;
+    border-radius: 35px;
+    font-size: 25px;
+    text-align: center;
+    margin-right: 10px;
+}
+
+.all-projects {
+    display: block;
+    text-align: center;
+    margin-top: 45px;
+}
+
+.all-projects:hover {
+    text-decoration:underline;
+}
