@@ -45,7 +45,6 @@ a {
     border-radius: 35px;
 }
 
-/* Content */
 .left {
     display: flex;
     flex-direction: column;
@@ -70,7 +69,6 @@ a {
     opacity: 50%;
 }
 
-/* Buttons */
 .hero-buttons {
     display: flex;
     align-items: center;
@@ -101,7 +99,6 @@ a {
     transition: all 0.3s ease;
 }
 
-/* headshot */
 .headshot-image img {
     width: 350px;
     height: 350px;
@@ -119,7 +116,6 @@ a {
     border-radius: 35px;
 }
 
-/* Section heading */
 .section-number {
     font-size: 25px;
     opacity: 50%;
@@ -127,12 +123,11 @@ a {
 }
 
 .services h2 {
-    font-size: 40px;
+    font-size: 35px;
     font-weight: 500;
     margin-bottom: 45px;
 }
 
-/* Service grid */
 .service-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -168,7 +163,7 @@ a {
     opacity: 50%;
 }
 
-/* SECTION 3: Selecter work */
+/* SECTION 3: Selected work */
 .selected-work {
     max-width: 1424px;
     margin: 40px auto;
@@ -178,7 +173,11 @@ a {
     border: 1px solid #000000;
 }
 
-/* GRID */
+.selected-work h2 {
+    font-weight: 500;
+    font-size: 35px;
+}
+
 .work-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -186,13 +185,11 @@ a {
     margin-top: 45px;
 }
 
-/* Project card */
 project-card {
     display: flex;
     flex-direction: column;
 }
 
-/* Project image */
 .project-image img {
     object-fit: cover;
     width: 100%;
@@ -201,7 +198,6 @@ project-card {
     border: 2px solid #000000;
 }
 
-/* Project info */
 .project-info {
     display: flex;
     justify-content: space-between;
@@ -219,7 +215,6 @@ project-card {
 
 }
 
-/* View button */
 .project-button {
     background-color: var(--button-colour);
     color: var(--text-colour2);
@@ -238,4 +233,105 @@ project-card {
 
 .all-projects:hover {
     text-decoration:underline;
+}
+
+/* SECTION 4: The process */
+.process {
+    max-width: 1424px;
+    margin: 40px auto;
+    padding: 45px;
+    display: grid;
+    grid-template-columns: 0.8fr 1.6fr;
+    align-items: center;
+    gap: 50px;
+
+
+    background-color: var(--cardbackground-colour);
+    border: 1px solid #000000;
+    border-radius: 35px;
+}
+
+.process-intro {
+    align-self: start;
+}
+
+.process-intro h2 {
+    font-weight: 500;
+    font-size: 35px;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 25px;
+}
+
+.process-card {
+    position: relative;
+    padding: 20px 25px;
+    border: 2px solid;
+    border-radius: 20px;
+    min-height: 150px;
+}
+
+.process-card h3 {
+    font-size: 25px;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+.process-card p {
+    font-size: 17px;
+}
+
+.process-number {
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.process-card i {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    font-size: 28px;
+}
+
+.discover {
+    background-color: var(--discovercard-colour);
+    border-color: #87AFCF;
+}
+
+.discover .process-number,
+.discover i {
+    color: #87AFCF;
+}
+
+.design {
+    background-color: var(--designcard-colour);
+    border-color: #7889B0;
+}
+
+.design .process-number,
+.design i {
+    color: #7889B0;
+}
+
+.develop {
+    background-color: var(--developcard-colour);
+    border-color: #1680FF;
+}
+
+.develop .process-number,
+.develop i {
+    color: #527FA5;
+}
+
+.launch {
+    background-color: var(--launchcard-colour);
+    border-color: #3982E8;
+}
+
+.launch .process-number,
+.launch i {
+    color: #527FA5;
 }
