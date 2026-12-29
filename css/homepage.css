@@ -32,3 +32,79 @@ a {
     color: var(--text-colour1);
     text-decoration: none;
 }
+
+/* SECTION 1: Hero */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1424px;
+    margin: 25px auto;
+    padding: 25px 35px;
+    background-color: var(--discription-colour);
+    border-radius: 35px;
+}
+
+/* Content */
+.left {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    align-items: flex-start;
+}
+
+.sub-header {
+    font-size: 25px;
+    opacity: 50%;
+    margin-bottom: 5px;
+}
+
+.left h2 {
+    font-size: 40px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.custom {
+    font-size: 20px;
+    opacity: 50%;
+}
+
+/* Buttons */
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 120px;
+}
+
+.button {
+    padding: 12px 30px;
+    border-radius: 15px;
+    font-size: 20px;
+}
+
+.primary {
+    background-color: var(--button-colour);
+    color: var(--text-colour2);
+}
+
+.secondary {
+    border: 1px solid #000000;
+}
+
+.primary .arrow {
+    display: inline-block;
+    opacity: 0;
+    transform: translateX(-8px);
+
+    transition: all 0.3s ease;
+}
+
+/* headshot */
+.headshot-image img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 120px;
+}

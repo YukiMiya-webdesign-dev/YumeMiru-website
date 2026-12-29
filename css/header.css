@@ -26,7 +26,6 @@ a {
 }
 
 /* NAVBAR */
-
 header {
     display: flex;
     justify-content: space-between;
@@ -39,6 +38,7 @@ header {
     border: 1px solid #000000;
 }
 
+/* Content */
 .brand {
     display: flex;
     flex-direction: column;
