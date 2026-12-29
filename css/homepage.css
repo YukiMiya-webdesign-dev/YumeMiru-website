@@ -185,7 +185,7 @@ a {
     margin-top: 45px;
 }
 
-project-card {
+.project-card {
     display: flex;
     flex-direction: column;
 }
@@ -212,7 +212,6 @@ project-card {
     border: 1px solid #000000;
     padding: 5px 30px;
     margin-left: 15px;
-
 }
 
 .project-button {
@@ -334,4 +333,37 @@ project-card {
 .launch .process-number,
 .launch i {
     color: #527FA5;
+}
+
+/* SECTION 5: start a project */
+.startproject {
+    max-width: 1424px;
+    margin: 25px auto;
+    padding: 25px 35px;
+    background-color: var(--footer-colour);
+    border-radius: 35px;
+}
+
+.startproject h2 {
+    font-weight: 600;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.startproject p {
+    font-size: 20px;
+    opacity: 50%;
+    margin-bottom: 20px;
+}
+
+.cta-button {
+    display: flex;
+    width: fit-content;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 450px;
+    background-color: var(--button-colour);
+    color: var(--text-colour2);
+    border-radius: 15px;
 }
