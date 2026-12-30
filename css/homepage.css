@@ -5,6 +5,10 @@
     --header-colour: #E8EEF8;
     --discription-colour: #DCE8F7;
     --button-colour: #25283A;
+    --button-text-colour1: #f8faff;
+    --button-text-colour2: #25283A;
+    --button-border1: #B8D3F0;
+    --button-border2: #8EADD3;
     --cardbackground-colour: #F7F7FA;
     --discovercard-colour: #E8EEF8;
     --designcard-colour: #E9ECF7;
@@ -78,18 +82,59 @@ a {
 
 .button {
     padding: 12px 30px;
-    border-radius: 15px;
+    border-radius: 17px;
     font-size: 20px;
+    transition: 
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease;
 }
 
 .primary {
-    background-color: var(--button-colour);
-    color: var(--text-colour2);
+    color: var(--button-text-colour1);
+    background: linear-gradient(
+        115deg,
+        #25283A,
+        #405675,
+        #718FB6
+    );
+    border: 1px solid var(--button-border1);
+    box-shadow:
+        0 5px 15px rgba(65, 91, 135, 0.20);
 }
 
 .secondary {
-    border: 1px solid #000000;
+    color: var(--button-text-colour2);
+
+    background: linear-gradient(
+        135deg,
+        #F8FAFF,
+        #DCE8F7
+    );
+
+    border: 1px solid var(--button-border2);
 }
+
+.primary:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 8px 24px rgba(85, 125, 180, 0.38),
+        0 0 12px rgba(169, 191, 224, 0.45);
+}
+
+.secondary:hover {
+    transform: translateY(-4px);
+
+    background: #FFFFFF;
+
+    border-color: #527FA5;
+
+    box-shadow:
+        0 7px 20px rgba(85, 125, 180, 0.22);
+}
+
 
 .headshot-image img {
     width: 400px;
@@ -357,4 +402,5 @@ a {
     background-color: var(--button-colour);
     color: var(--text-colour2);
     border-radius: 15px;
+    font-size: 20px;
 }
