@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/workpage.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <script src="../javascript/workpage.js"></script>
+
+    <title>Yumemiya</title>
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <header>
+
+        <hgroup class="brand">
+            <h2>Yukimiya.</h2>
+            <p>creative web studio.</p>
+        </hgroup>
+
+        <nav class="navigation">
+            <ul>
+                <li><a href="homepage.html">home</a></li>
+                <li><a href="workpage.html" class="active">work</a></li>
+                <li><a href="servicepage.html">services</a></li>
+                <li><a href="aboutpage.html">about</a></li>
+                <li><a href="contactpage.html">contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SECTION 1: short introduction -->
+         <section class="introduction-card">
+
+         <p class="subheader">01/work</p>
+         <h2 class="intro-header">A collection of creations</h2>
+         <p class="intro-discription">Explore websites designed for creators, VTubers and cosplayers</p>
+         </section>
+
+         <!-- SECTION 2: Project-gallery -->
+         <section class="project-gallery">
+            <p class="project-subheader">Explore my work</p>
+
+            <nav class="category-filter">
+                <button class="filter-button active" data-category="all">All projects</button>
+                <button class="filter-button" data-category="vtubers">VTubers</button>
+                <button class="filter-button" data-category="cosplay">Cosplay</button>
+                <button class="filter-button" data-category="gaming">Gaming</button>
+                <button class="filter-button" data-category="other">Other</button>
+            </nav>
+
+            <div class="project-grid" id="project-container">
+
+            </div>
+         </section>
+
+         <!-- SECTION 5: start a project -->
+         <section class="startproject">
+
+            <h2>Have a vision of your own?</h2>
+            <p>let's bring it to life.</p>
+            <a href="contactpage.html" class="cta-button">Start a project →</a>
+            
+         </section>
+    </main>
+
+    <footer>
+
+    </footer>
