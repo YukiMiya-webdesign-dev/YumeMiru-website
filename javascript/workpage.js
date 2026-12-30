@@ -41,16 +41,25 @@ fetch("../data/projects.json")
 
             card.dataset.category = project.category;
 
-        card.innerHTML = `
+
+            card.innerHTML = `
             <img src="${project.image}" alt="${project.title}">
 
-            <div class="project-info">
-                <h3>${project.title}</h3>
-                <a href="${project.link}">View project →</a>
-             </div>
+                <div class="project-info">
 
-        `;
+                    <div class="project-heading">
+                        <span class="project-category">${project.category}</span>
+                        <h3>${project.title}</h3>
+                    </div>
 
+                    <a href="${project.link}" class="project-button">
+                        View project
+                        <span>↗</span>
+                    </a>
+
+                </div>
+            `;
+            
             container.appendChild(card);
         })
     });
