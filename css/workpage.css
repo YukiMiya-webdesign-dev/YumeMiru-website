@@ -1,0 +1,177 @@
+:root {
+    --text-colour1: #000000;
+    --text-colour2: #ffffff;
+    --body-colour: #F8FAFF;
+    --introduction-colour: #DCE8F7;
+    --button-colour: #25283A;
+    --cardbackground-colour: #F7F7FA;
+    --footer-colour: #E9ECF7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'poppins', sans-serif;
+    background-color: var(--body-colour);
+}
+
+a {
+    color: var(--text-colour1);
+    text-decoration: none;
+}
+
+/* SECTION 1: introduction */
+.introduction-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 1424px;
+    margin: 25px auto;
+    padding: 25px 35px;
+    background-color: var(--introduction-colour);
+    border-radius: 35px;
+}
+
+.subheader {
+    font-size: 25px;
+    opacity: 50%;
+    margin-bottom: 5px;
+}
+
+.intro-header {
+    font-size: 40px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.intro-discription {
+    font-size: 20px;
+    opacity: 50%;
+}
+
+/* SECTION 2: Project-gallery */
+.project-gallery {
+    max-width: 1424px;
+    margin: 40px auto;
+    padding: 45px;
+    background-color: var(--cardbackground-colour);
+    border-radius: 35px;
+    border: 1px solid #000000;
+}
+
+.project-subheader {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.category-filter {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.category-filter .filter-button {
+    padding: 12px 50px;
+    border-radius: 35px;
+    background-color: transparent;
+    border: 1px solid #000000;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.category-filter .filter-button.active {
+    background-color: #000000;
+    color: var(--text-colour2);
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card img {
+    object-fit: cover;
+    width: 100%;
+    aspect-ratio: 1.12 / 1;
+    border-radius: 30px;
+    border: 2px solid #000000;
+}
+
+.project-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.project-info h3 {
+    font-size: 25px;
+    font-weight: 500;
+    border: 1px solid #000000;
+    padding: 5px 30px;
+    margin-left: 15px;
+}
+
+.project-info a {
+    background-color: var(--button-colour);
+    color: var(--text-colour2);
+    padding: 10px 25px;
+    border-radius: 35px;
+    font-size: 25px;
+    text-align: center;
+    margin-right: 10px;
+}
+
+/* animtions */
+.filter-button:hover {
+    background-color: #e8eef8;
+    cursor: pointer;
+}
+
+/* SECTION 5: start a project */
+.startproject {
+    max-width: 1424px;
+    margin: 25px auto;
+    padding: 25px 35px;
+    background-color: var(--footer-colour);
+    border-radius: 35px;
+}
+
+.startproject h2 {
+    font-weight: 600;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.startproject p {
+    font-size: 20px;
+    opacity: 50%;
+    margin-bottom: 20px;
+}
+
+.cta-button {
+    display: flex;
+    width: fit-content;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 450px;
+    background-color: var(--button-colour);
+    color: var(--text-colour2);
+    border-radius: 15px;
+}

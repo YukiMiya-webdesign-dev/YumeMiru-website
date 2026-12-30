@@ -1,0 +1,29 @@
+[
+    {
+        "title": "VTuber portfolio",
+        "category": "vtubers",
+        "image": "../assets/image placeholder.png",
+        "link": "#"
+    },
+
+    {
+        "title": "Cosplay Portfolio",
+        "category": "cosplay",
+        "image": "../assets/image placeholder.png",
+        "link": "#"
+    },
+
+    {
+        "title": "Creator Website",
+        "category": "gaming",
+        "image": "../assets/image placeholder.png",
+        "link": "#"
+    },
+
+    {
+        "title": "VTuber portfolio",
+        "category": "vtubers",
+        "image": "../assets/image placeholder.png",
+        "link": "#"
+    }
+]
