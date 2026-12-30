@@ -58,13 +58,13 @@ a {
     margin-bottom: 5px;
 }
 
-.left h2 {
+.hero-header {
     font-size: 40px;
     font-weight: 500;
     margin-bottom: 5px;
 }
 
-.custom {
+.hero-discription {
     font-size: 20px;
     opacity: 50%;
 }
@@ -91,19 +91,22 @@ a {
     border: 1px solid #000000;
 }
 
-.primary .arrow {
-    display: inline-block;
-    opacity: 0;
-    transform: translateX(-8px);
-
-    transition: all 0.3s ease;
-}
-
 .headshot-image img {
-    width: 350px;
-    height: 350px;
+    width: 400px;
+    height: 400px;
     object-fit: cover;
-    border-radius: 120px;
+    padding: 5px;
+    border-radius: 200px;
+    border: 2px solid #A8C2E2;
+    background: linear-gradient(
+        135deg,
+        #9ABDE2,
+        #F8FCFF,
+        #B8D5F2,
+        #E8E8F8,
+        #FFFFFF,
+        #8FAFD6
+    );
 }
 
 /* SECTION 2: What i create */
@@ -116,13 +119,7 @@ a {
     border-radius: 35px;
 }
 
-.section-number {
-    font-size: 25px;
-    opacity: 50%;
-    margin-bottom: 5px;
-}
-
-.services h2 {
+.services .section-title {
     font-size: 35px;
     font-weight: 500;
     margin-bottom: 45px;
@@ -173,7 +170,7 @@ a {
     border: 1px solid #000000;
 }
 
-.selected-work h2 {
+.selected-work .section-title {
     font-weight: 500;
     font-size: 35px;
 }
@@ -198,7 +195,7 @@ a {
     border: 2px solid #000000;
 }
 
-.project-info {
+.project-type {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -206,7 +203,7 @@ a {
     gap: 20px;
 }
 
-.project-info h3 {
+.project-type h3 {
     font-size: 25px;
     font-weight: 500;
     border: 1px solid #000000;
@@ -243,18 +240,16 @@ a {
     grid-template-columns: 0.8fr 1.6fr;
     align-items: center;
     gap: 50px;
-
-
     background-color: var(--cardbackground-colour);
     border: 1px solid #000000;
     border-radius: 35px;
 }
 
-.process-intro {
+.process-text {
     align-self: start;
 }
 
-.process-intro h2 {
+.process-text .section-title {
     font-weight: 500;
     font-size: 35px;
 }
@@ -300,8 +295,7 @@ a {
     border-color: #87AFCF;
 }
 
-.discover .process-number,
-.discover i {
+.discover .process-number, .discover i {
     color: #87AFCF;
 }
 
@@ -310,8 +304,7 @@ a {
     border-color: #7889B0;
 }
 
-.design .process-number,
-.design i {
+.design .process-number, .design i {
     color: #7889B0;
 }
 
@@ -320,8 +313,7 @@ a {
     border-color: #1680FF;
 }
 
-.develop .process-number,
-.develop i {
+.develop .process-number, .develop i {
     color: #527FA5;
 }
 
@@ -330,8 +322,7 @@ a {
     border-color: #3982E8;
 }
 
-.launch .process-number,
-.launch i {
+.launch .process-number, .launch i {
     color: #527FA5;
 }
 
