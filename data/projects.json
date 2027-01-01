@@ -1,7 +1,7 @@
 [
     {
         "title": "VTuber portfolio",
-        "category": "vtuber",
+        "category": "vtubers",
         "image": "../assets/image placeholder.png",
         "link": "#"
     },
@@ -15,14 +15,14 @@
 
     {
         "title": "Creator Website",
-        "category": "creator",
+        "category": "gaming",
         "image": "../assets/image placeholder.png",
         "link": "#"
     },
 
     {
         "title": "VTuber portfolio",
-        "category": "vtuber",
+        "category": "vtubers",
         "image": "../assets/image placeholder.png",
         "link": "#"
     }
