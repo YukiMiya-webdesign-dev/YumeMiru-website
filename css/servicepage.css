@@ -1,0 +1,271 @@
+:root {
+    --body-colour: #F8FAFF;
+    --introduction-colour: #DCE8F7;
+    --text-colour1: #000000;
+    --text-colour2: #ffffff;
+    --button-colour: #25283A;
+    --cardbackground-colour: #F7F7FA;
+    --creativecard-colour: #C8DDF4;
+    --discovercard-colour: #E8EEF8;
+    --designcard-colour: #E9ECF7;
+    --developcard-colour: #DCE8F7;
+    --launchcard-colour: #F0F5FC;
+    --footer-colour: #E9ECF7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'poppins', sans-serif;
+    background-color: var(--body-colour);
+}
+
+a {
+    color: var(--text-colour1);
+    text-decoration: none;
+}
+
+/* SECTION 1: introduction */
+.introduction-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 1424px;
+    margin: 25px auto;
+    padding: 25px 35px;
+    background-color: var(--introduction-colour);
+    border-radius: 35px;
+}
+
+.subheader {
+    font-size: 25px;
+    opacity: 50%;
+    margin-bottom: 5px;
+}
+
+.intro-header {
+    font-size: 40px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.intro-discription {
+    font-size: 20px;
+    opacity: 50%;
+}
+
+/* SECTION 2: What i create */
+.services {
+    max-width: 1424px;
+    margin: 40px auto;
+    padding: 30px;
+}
+
+.section-subheader {
+    font-size: 30px;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.service-cards {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    margin-bottom: 30px;
+    border: 1px solid #000000;
+    border-radius: 35px;
+    background-color: var(--cardbackground-colour);
+}
+
+.service-cards h3 {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.service-cards i {
+    margin-right: 10px;
+}
+
+.service-cards p {
+    font-size: 20px;
+    opacity: 50%;
+}
+
+.service-cards.custom {
+    margin-bottom: 60px;
+}
+
+/* SECTION 3: How much does it cost */
+.pricing {
+    max-width: 1424px;
+    margin: 40px auto;
+    padding: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.pricing .section-subheader {
+    width: 100%;
+}
+
+.cost-cards {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 280px;
+    padding: 30px;
+    margin-bottom: 30px;
+    border: 1px solid #000000;
+    border-radius: 35px;
+}
+
+.cost-cards h3 {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.cost-cards .cost {
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.cost-cards .kind {
+    font-size: 20px;
+    opacity: 50%;
+}
+
+.cost-cards.essential {
+    background-color: var(--cardbackground-colour);
+}
+
+.cost-cards.creative {
+    background-color: var(--creativecard-colour);
+}
+
+/* SECTION 4: How it works */
+.process {
+    max-width: 1424px;
+    margin: 40px auto;
+    padding: 40px 35px;
+    background-color: #F7F7FA;
+    border: 2px solid #25283A;
+    border-radius: 35px;
+    display: flex;
+    flex-direction: column;
+}
+
+.process .process-description {
+    font-size: 20px;
+    opacity: 50%;
+    margin-bottom: 20px;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.process-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 25px;
+    min-height: 216px;
+
+    border: 2px solid;
+    border-radius: 35px;
+}
+
+.process-number {
+    font-size: 30px;
+    font-weight: 500;
+    color: #527FA5;
+    margin-bottom: 12px;
+}
+
+.process-card h3 {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.process-card p {
+    font-size: 20px;
+}
+
+.process-card i {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 38px;
+    color: #527FA5;
+}
+
+.discover {
+    background-color: #E8EEF8;
+    border-color: #80B3FF;
+}
+
+.design {
+    background-color: #E9ECF7;
+    border-color: #7189FF;
+}
+
+.develop {
+    background-color: #DCE8F7;
+    border-color: #1680FF;
+}
+
+.launch {
+    background-color: #F0F5FC;
+    border-color: #3982E8;
+}
+
+/* Section 5: start a project */
+.startproject {
+    max-width: 1424px;
+    margin: 25px auto;
+    padding: 25px 35px;
+    background-color: var(--footer-colour);
+    border-radius: 35px;
+}
+
+.startproject h2 {
+    font-weight: 600;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.startproject p {
+    font-size: 20px;
+    opacity: 50%;
+    margin-bottom: 20px;
+}
+
+.cta-button {
+    display: flex;
+    width: fit-content;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 450px;
+    background-color: var(--button-colour);
+    color: var(--text-colour2);
+    border-radius: 15px;
+    font-size: 20px;
+}
